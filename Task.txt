@@ -1,0 +1,63 @@
+Hiring Project Challenge: Product Developer
+
+Simple Notes Application
+Deskripsi
+
+Anda diminta untuk membuat aplikasi sederhana yang dapat menambah, menghapus dan menampilkan
+daftar catatan (notes) menggunakan Java Spring Boot di sisi back-end dan Angular 2 di sisi front-end.
+
+Aplikasi ini tidak memerlukan database; data akan disimpan secara sementara di memori aplikasi.
+
+Proyek ini bertujuan untuk mengukur kemampuan Anda dalam menerapkan konsep RESTful API,
+arsitektur yang baik, serta kemampuan clean coding menggunakan stack yang diberikan.
+
+Kriteria Proyek
+
+• Stack Teknologi yang Digunakan:
+a. Back-End: Java Spring Boot
+b. Front-End: Angular 2
+
+• Astrapay Base Project: Anda diminta untuk melanjutkan dan mengembangkan dari starter
+project berikut:
+https://github.com/astrapay/astrapay-spring-boot-external
+
+• Konsep RESTful harus diterapkan dengan benar, termasuk penggunaan HTTP methods dan
+response codes yang sesuai standard https://stackoverflow.blog/2020/03/02/best-practices-for-
+rest-api-design
+
+• Menerapkan best practises dalam clean codes https://www.baeldung.com/java-clean-code
+• Menerapkan basic validation dan unit test pada setiap API yang diimplementasi
+• Menerapkan konsep Object Oriented yang sesuai dengan prinsip SOLID
+
+https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-
+of-object-oriented-design
+
+• Aplikasi tidak menggunakan database eksternal (data hanya disimpan sementara di memori
+aplikasi).
+• Diperbolehkan menggunakan library CSS tambahan (Bootstrap, Angular Material, atau lainnya)
+jika diperlukan, untuk mempercepat pengembangan front-end.
+
+Batasan Penggunaan AI
+• Anda diperbolehkan menggunakan AI (seperti ChatGPT atau Copilot) hanya untuk berkonsultasi
+atau mencari referensi.
+• Seluruh kode harus ditulis sendiri, dan penggunaan full AI-generated code tidak diperbolehkan.
+
+Kriteria Penilaian :
+
+1. Clean Coding
+• Kode harus mengikuti best practices untuk Spring Boot dan Angular.
+• Struktur kode harus mudah dipahami dan scalable.
+
+2. Arsitektur
+• Project Spring Boot harus diimplementasi dengan arsitektur sesuai dengan Astrapay Starter
+• Gunakan Angular service untuk komunikasi dengan API.
+
+3. RESTful Implementation
+• Gunakan metode HTTP yang sesuai dengan standard RESTful, lihat referensi
+
+4. Fungsi Utama Berjalan dengan Baik
+• Aplikasi dapat menampilkan daftar catatan yang ada
+• Aplikasi dapat menambah catatan baru
+• Aplikasi dapat menghapus catatan yang ada
+• Tambahkan validasi sederhana di sisi back-end dan front-end (misalnya, catatan tidak boleh
+kosong).

@@ -1,0 +1,28 @@
+GetAllNotes :
+curl --location --request GET 'http://localhost:8082/api/notes' \
+--header 'Content-Type: application/json' \
+--data '{
+    "title": "Catatan Ke empat",
+    "content": "Test Catatan keempat Rizal"
+}'
+
+
+GetNoteById:
+curl --location --request GET 'http://localhost:8082/api/notes/5' \
+--header 'Content-Type: application/json' \
+--data '{
+    "title": "Catatan Ke empat",
+    "content": "Test Catatan keempat Rizal"
+}'
+
+
+CreateNote:
+curl --location 'http://localhost:8082/api/notes' \
+--header 'Content-Type: application/json' \
+--data '{
+    "title": "Catatan Ke empat",
+    "content": "Test Catatan keempat Rizal"
+}'
+
+DeleteNote:
+curl --location --request DELETE 'http://localhost:8082/api/notes/delete/1'
